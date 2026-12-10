@@ -3,7 +3,7 @@ layout: project
 title: Reflection on Engineering Ethics
 description: A course reflection from MAE 4300 on circular engineering, professional responsibility, stakeholder perspectives, and ethical decision-making.
 technologies: [Engineering Ethics, Circular Engineering, Stakeholder Analysis]
-image: /assets/images/engineering-ethics-cover.svg
+image: /assets/images/engineering-ethics-cover.png
 project_type: coursework
 published: true
 ---
