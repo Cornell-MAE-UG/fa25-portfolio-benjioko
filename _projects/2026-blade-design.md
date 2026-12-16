@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: BEYJ Wind-Turbine Blade Design
