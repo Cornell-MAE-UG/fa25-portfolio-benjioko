@@ -7,7 +7,6 @@ image: /assets/images/fluids_ht_final/group_photo.jpeg
 project_type: coursework
 published: true
 ---
-
 ## Project Overview
 
 Designed and tested a three-blade wind-turbine rotor to maximize energy extraction under specified wind conditions and mechanical constraints. Our team developed a 7-inch-radius rotor using the NACA 2410 airfoil, with a design operating point of 4.686 m/s and 1,762 RPM. The project involved aerodynamic blade sizing, structural validation, manufacturing, and experimental performance evaluation.
